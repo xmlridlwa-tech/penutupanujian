@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materi — MS Word & Python</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="brand"><span>Kata</span><span class="py">.kode</span></div>
+    <nav class="top">
+      <a href="index.html">Beranda</a>
+      <a href="materi.html" class="active">Materi</a>
+      <a href="latihan.html">Latihan Soal</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="subject-tabs">
+    <button data-target="word" class="active">Microsoft Word</button>
+    <button data-target="python">Algoritma &amp; Python</button>
+  </div>
+
+  <!-- ========================= MATERI: MS WORD ========================= -->
+  <section id="word" class="subject word active">
+
+    <div class="topic">
+      <h3>1. Mengenal antarmuka Word <span class="pill">Interface</span></h3>
+      <p>Bagian-bagian jendela Word yang sering ditanyakan:</p>
+      <ul>
+        <li><b>Quick Access Toolbar</b> — bilah kecil di pojok kiri atas berisi tombol simpan cepat, Undo, dan Redo.</li>
+        <li><b>Title Bar</b> — menampilkan nama dokumen, di bagian paling atas jendela.</li>
+        <li><b>Ribbon / Ribbon Tab</b> — kumpulan tab perintah (Home, Insert, Layout, dst) dengan ikon-ikon di dalamnya.</li>
+        <li><b>Ruler</b> — mistar di atas dan kiri lembar kerja, untuk mengatur tabulasi dan margin.</li>
+        <li><b>Status Bar</b> — garis info di bagian bawah (jumlah halaman, kata, bahasa, zoom).</li>
+        <li><b>Gridlines</b> &amp; <b>Navigation Pane</b> — garis bantu tak tercetak dan panel navigasi/daftar judul di sisi kiri.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>2. Format teks dasar <span class="pill">Home</span></h3>
+      <p>Semua ada di tab <b>Home</b>, grup <b>Font</b>:</p>
+      <ul>
+        <li><b>Bold (B)</b> — menebalkan teks yang dipilih.</li>
+        <li><b>Italic (I)</b> — memiringkan teks.</li>
+        <li><b>Underline (U)</b> — memberi garis bawah; tekan <b>Ctrl+Shift+D</b> untuk garis bawah ganda (Double Underline).</li>
+        <li>Warna teks, ukuran font, dan jenis font juga ada di grup yang sama.</li>
+      </ul>
+      <table>
+        <tr><th>Shortcut</th><th>Fungsi</th></tr>
+        <tr><td><code>Ctrl + B</code></td><td>Bold</td></tr>
+        <tr><td><code>Ctrl + I</code></td><td>Italic (cetak miring)</td></tr>
+        <tr><td><code>Ctrl + U</code></td><td>Underline</td></tr>
+        <tr><td><code>Ctrl + S</code></td><td>Simpan dokumen</td></tr>
+        <tr><td><code>Ctrl + C</code> / <code>Ctrl + V</code></td><td>Copy / Paste</td></tr>
+        <tr><td><code>Ctrl + Z</code> / <code>Ctrl + Y</code></td><td>Undo / Redo</td></tr>
+      </table>
+    </div>
+
+    <div class="topic">
+      <h3>3. Paragraf &amp; perataan <span class="pill">Paragraph</span></h3>
+      <ul>
+        <li><b>Align Left / Center / Align Right</b> — rata kiri, tengah, kanan.</li>
+        <li><b>Justify</b> — rata kiri <i>dan</i> kanan sekaligus, sisi kiri-kanan paragraf sejajar rapi.</li>
+        <li><b>Bullets</b> — daftar bertingkat dengan simbol (titik, centang, panah). <b>Numbering</b> — daftar dengan angka. <b>Multilevel List</b> — daftar berjenjang (1, 1.1, 1.1.1).</li>
+        <li><b>Widow/Orphan Control</b> — mencegah satu baris tunggal sebuah paragraf tertinggal sendirian di awal atau akhir halaman.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>4. Page Layout: margin, orientasi, dan Section Break <span class="pill">Layout</span></h3>
+      <ul>
+        <li><b>Margins</b> (Layout → Page Setup → Margins) — mengatur jarak teks dari tepi atas, bawah, kiri, kanan kertas.</li>
+        <li><b>Orientation</b> — <b>Portrait</b> (berdiri/vertikal) atau <b>Landscape</b> (tidur/horizontal).</li>
+        <li><b>Page Break</b> vs <b>Section Break</b>: Page Break hanya memindahkan isi ke halaman baru tanpa mengubah format layout. Section Break membagi dokumen menjadi beberapa bagian yang masing-masing bisa punya margin, orientasi, atau header/footer berbeda.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>5. Menu Insert <span class="pill">Insert</span></h3>
+      <ul>
+        <li><b>Header &amp; Footer</b> — info yang muncul otomatis di setiap halaman (atas/bawah), misalnya nomor halaman, judul bab. Bisa diatur <b>Different First Page</b> agar halaman pertama berbeda tata letaknya.</li>
+        <li><b>SmartArt</b> — grafik visual terstruktur: struktur organisasi, alur proses, piramida.</li>
+        <li><b>WordArt</b> — teks dekoratif bergaya.</li>
+        <li><b>Drop Cap</b> — huruf pertama paragraf dibuat besar mencakup beberapa baris, umum di awal artikel.</li>
+        <li><b>Shapes, Chart, Table, Picture, Text Box</b> — objek visual dan tabel standar.</li>
+        <li><b>Object → Text from File</b> — menyisipkan seluruh isi file Word lain ke posisi kursor tanpa membuka file itu secara manual.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>6. Heading Styles &amp; Daftar Isi Otomatis <span class="pill">References</span></h3>
+      <p>Agar fitur <b>Table of Contents</b> (daftar isi otomatis) berfungsi, semua judul bab dan sub-bab <b>wajib</b> diberi <b>Heading Styles</b> (Heading 1, Heading 2, dst) — bukan sekadar di-bold atau diperbesar fontnya. Urutan kerjanya: beri heading pada judul dulu → baru sisipkan Table of Contents dari tab References.</p>
+      <p>Jika sub-bab tidak muncul di daftar isi, penyebab paling umum: sub-bab itu masih memakai format <b>Normal</b>, belum diberi gaya Heading.</p>
+    </div>
+
+    <div class="topic">
+      <h3>7. Mail Merge <span class="pill">Mailings</span></h3>
+      <p>Mail Merge dipakai untuk membuat banyak surat/sertifikat sekaligus dari satu template + daftar data (misalnya daftar nama &amp; alamat). <b>Merge Field</b> adalah elemen dinamis yang disisipkan ke surat utama untuk menampung variabel seperti nama atau alamat penerima, diambil dari <b>Data Source</b>.</p>
+    </div>
+
+    <div class="topic">
+      <h3>8. Fitur bantu pengetikan <span class="pill">Tools</span></h3>
+      <ul>
+        <li><b>AutoCorrect</b> — otomatis mendeteksi &amp; memperbaiki salah ketik, serta menyisipkan simbol cepat dari singkatan huruf.</li>
+        <li><b>Macros</b> — merekam serangkaian perintah keyboard dan mouse untuk dijalankan ulang secara otomatis.</li>
+        <li><b>Quick Parts / Building Blocks Organizer</b> — menyimpan elemen dokumen terstruktur (kop surat, tabel standar, sampul) agar bisa dipakai ulang dengan cepat.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>9. Wrap Text pada gambar <span class="pill">Format Picture</span></h3>
+      <ul>
+        <li><b>In Line with Text</b> — gambar menyatu dalam baris teks seperti huruf biasa.</li>
+        <li><b>Square</b> — teks mengalir membentuk kotak di sekeliling gambar.</li>
+        <li><b>Tight</b> — teks mengikuti lekukan bentuk luar gambar secara rapat.</li>
+        <li><b>Behind Text</b> / <b>In Front of Text</b> — gambar di belakang atau di depan teks.</li>
+        <li><b>Through</b> — mirip Tight tapi teks bisa masuk ke area kosong di dalam bentuk gambar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========================= MATERI: PYTHON / ALGORITMA ========================= -->
+  <section id="python" class="subject py">
+
+    <div class="topic">
+      <h3>1. Apa itu algoritma? <span class="pill">Konsep</span></h3>
+      <p>Algoritma adalah <b>urutan langkah logis dan sistematis</b> untuk menyelesaikan suatu masalah. Donald E. Knuth merumuskan lima ciri algoritma yang baik:</p>
+      <ul>
+        <li><b>Input</b> — punya nol atau lebih masukan.</li>
+        <li><b>Output</b> — menghasilkan minimal satu keluaran.</li>
+        <li><b>Definiteness</b> — setiap langkah jelas, tidak ambigu.</li>
+        <li><b>Finiteness</b> — harus <b>berakhir</b> setelah sejumlah langkah yang terbatas (tidak berjalan selamanya).</li>
+        <li><b>Effectiveness</b> — setiap langkah cukup sederhana untuk benar-benar bisa dikerjakan.</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>2. Pseudocode <span class="pill">Notasi</span></h3>
+      <p>Pseudocode adalah kode semu yang menyerupai bahasa pemrograman tapi dirancang agar <b>mudah dibaca manusia</b>. Ciri utamanya: <b>tidak terikat pada sintaks kaku</b> suatu bahasa pemrograman tertentu.</p>
+      <p>Struktur pseudocode umumnya punya tiga bagian:</p>
+      <ul>
+        <li><b>Judul</b> — nama algoritma/program.</li>
+        <li><b>Deklarasi</b> — mendefinisikan nama variabel dan tipe data yang akan dipakai.</li>
+        <li><b>Deskripsi</b> — langkah-langkah penyelesaian, biasa ditulis dengan kata kunci seperti <code>READ</code>/<code>INPUT</code> (mengambil masukan pengguna) dan <code>PRINT</code>/<code>WRITE</code> (menampilkan keluaran).</li>
+      </ul>
+    </div>
+
+    <div class="topic">
+      <h3>3. Flowchart &amp; simbol-simbolnya <span class="pill">Diagram alir</span></h3>
+      <p>Flowchart adalah diagram/bagan alir yang menggambarkan langkah-langkah penyelesaian masalah memakai simbol-simbol standar.</p>
+      <table>
+        <tr><th>Simbol</th><th>Bentuk</th><th>Fungsi</th></tr>
+        <tr><td>Terminator</td><td>Oval/elips</td><td>Penanda mulai atau selesai program</td></tr>
+        <tr><td>Input/Output</td><td>Jajaran genjang</td><td>Menyatakan masukan atau keluaran data</td></tr>
+        <tr><td>Process</td><td>Persegi panjang</td><td>Proses atau penghitungan/aritmatika</td></tr>
+        <tr><td>Decision</td><td>Belah ketupat</td><td>Memilih alur berdasarkan suatu kondisi (percabangan)</td></tr>
+        <tr><td>Connector</td><td>Lingkaran kecil</td><td>Penghubung antar simbol atau antar halaman</td></tr>
+        <tr><td>Arrow</td><td>Anak panah</td><td>Menunjukkan arah alur proses</td></tr>
+      </table>
+    </div>
+
+    <div class="topic">
+      <h3>4. Variabel &amp; tipe data <span class="pill">Dasar</span></h3>
+      <p><b>Variabel</b> adalah tempat menyimpan nilai data di memori yang nilainya bisa berubah-ubah selama program berjalan. Tipe data umum:</p>
+      <table>
+        <tr><th>Tipe</th><th>Contoh nilai</th></tr>
+        <tr><td><b>Integer</b></td><td>bilangan bulat: -5, 0, 100</td></tr>
+        <tr><td><b>Float</b></td><td>bilangan pecahan/desimal: 3.14</td></tr>
+        <tr><td><b>String</b></td><td>teks: "Halo"</td></tr>
+        <tr><td><b>Boolean</b></td><td>hanya dua nilai: True atau False</td></tr>
+        <tr><td><b>Char</b></td><td>satu karakter tunggal: 'A'</td></tr>
+      </table>
+    </div>
+
+    <div class="topic">
+      <h3>5. Input &amp; output di Python <span class="pill">Fungsi bawaan</span></h3>
+      <ul>
+        <li><code>print()</code> — menampilkan teks atau nilai variabel ke layar.</li>
+        <li><code>input()</code> — membaca masukan dari pengguna. Hasil <code>input()</code> <b>selalu bertipe String secara default</b>, walau yang diketik angka.</li>
+        <li>Karena itu, untuk mengubah masukan jadi angka perlu <b>konversi tipe</b>: <code>int(input())</code> untuk bilangan bulat, <code>float(input())</code> untuk bilangan desimal.</li>
+      </ul>
+      <pre>nama = input("Siapa namamu? ")
+umur = int(input("Umur: "))
+print("Halo " + nama)</pre>
+    </div>
+
+    <div class="topic">
+      <h3>6. Operator perbandingan &amp; logika <span class="pill">Ekspresi</span></h3>
+      <table>
+        <tr><th>Operator</th><th>Arti</th></tr>
+        <tr><td><code>==</code></td><td>sama dengan</td></tr>
+        <tr><td><code>!=</code></td><td>tidak sama dengan</td></tr>
+        <tr><td><code>&gt;</code> / <code>&lt;</code></td><td>lebih besar / lebih kecil</td></tr>
+        <tr><td><code>&gt;=</code> / <code>&lt;=</code></td><td>lebih besar sama dengan / lebih kecil sama dengan</td></tr>
+      </table>
+      <p>Contoh: jika <code>x = 10</code>, maka <code>x &gt;= 10</code> bernilai <code>True</code>, sedangkan <code>x == 5</code> bernilai <code>False</code>.</p>
+    </div>
+
+    <div class="topic">
+      <h3>7. Struktur kondisi if / elif / else <span class="pill">Percabangan</span></h3>
+      <p>Penulisan kondisi di Python selalu diakhiri <b>titik dua (:)</b>, dan isi blok kodenya ditentukan oleh <b>indentasi</b> (spasi/tab di awal baris) — bukan kurung kurawal seperti bahasa lain.</p>
+      <pre>angka = 7
+if angka % 2 == 0:
+    print("Genap")
+elif angka == 0:
+    print("Nol")
+else:
+    print("Ganjil")</pre>
+      <p><code>elif</code> dipakai untuk mengecek kondisi alternatif jika kondisi <code>if</code> sebelumnya bernilai False. Operator <code>%</code> (modulus) menghasilkan sisa bagi — dipakai umum untuk mengecek genap/ganjil.</p>
+    </div>
+
+    <div class="topic">
+      <h3>8. Penggabungan string <span class="pill">String</span></h3>
+      <p>Tanda <code>+</code> pada dua string akan <b>menggabungkan apa adanya</b>, termasuk spasi yang memang sudah ada di dalam teksnya.</p>
+      <pre>print("Halo " + "Dunia")
+# Output: Halo Dunia</pre>
+    </div>
+
+    <div class="topic">
+      <h3>9. Algoritma vs Program vs Flowchart <span class="pill">Perbandingan istilah</span></h3>
+      <ul>
+        <li><b>Algoritma</b> — urutan langkah logis penyelesaian masalah (bentuk pemikiran).</li>
+        <li><b>Pseudocode</b> — algoritma ditulis menyerupai bahasa pemrograman, untuk manusia.</li>
+        <li><b>Flowchart</b> — algoritma digambarkan dengan simbol-simbol diagram.</li>
+        <li><b>Program</b> — algoritma yang sudah ditulis dalam bahasa pemrograman sungguhan (misalnya Python) dan bisa dijalankan komputer.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Materi ini ringkasan untuk belajar — cakupannya sengaja lebih luas daripada soal latihan.</footer>
+
+<script src="js/materi.js"></script>
+</body>
+</html>

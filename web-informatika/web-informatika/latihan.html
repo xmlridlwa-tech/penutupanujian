@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan Soal — MS Word & Python</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="brand"><span>Kata</span><span class="py">.kode</span></div>
+    <nav class="top">
+      <a href="index.html">Beranda</a>
+      <a href="materi.html">Materi</a>
+      <a href="latihan.html" class="active">Latihan Soal</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="quiz-head">
+    <h1 style="font-size:26px;margin:0 0 6px">Latihan Soal</h1>
+    <p>Pilih jawaban tiap soal. Setelah memilih, halaman otomatis menggulir ke soal berikutnya. Pakai bola di pojok kanan bawah untuk lihat skor atau lompat ke soal tertentu.</p>
+  </div>
+
+  <div class="quiz-tabs">
+    <button type="button" class="active word" data-set="quiz-word">Microsoft Word · 33 soal</button>
+    <button type="button" class="py" data-set="quiz-py">Algoritma &amp; Python · 25 soal</button>
+  </div>
+
+  <!-- ===== SET: MS WORD ===== -->
+  <section id="quiz-word" class="quiz-set word active" data-prefix="W">
+    <div class="start-screen">
+      <h2>Microsoft Word — 33 soal</h2>
+      <p>Jawaban benar &amp; pembahasan langsung tampil setiap kamu memilih opsi.</p>
+      <button type="button" class="btn-start">Mulai Latihan</button>
+    </div>
+    <div class="q-list"></div>
+  </section>
+
+  <!-- ===== SET: PYTHON ===== -->
+  <section id="quiz-py" class="quiz-set py" data-prefix="P">
+    <div class="start-screen">
+      <h2>Algoritma &amp; Python — 25 soal</h2>
+      <p>Jawaban benar &amp; pembahasan langsung tampil setiap kamu memilih opsi.</p>
+      <button type="button" class="btn-start">Mulai Latihan</button>
+    </div>
+    <div class="q-list"></div>
+  </section>
+</main>
+
+<footer class="wrap">Soal persis mengikuti file yang kamu kirim. Dua soal bergambar ditandai ⚠ karena gambar aslinya tidak ikut terkirim.</footer>
+
+<button type="button" class="fab word" id="fab-word">0/33</button>
+<div class="panel" id="panel-word"></div>
+
+<button type="button" class="fab py" id="fab-py" hidden>0/25</button>
+<div class="panel" id="panel-py"></div>
+
+<script src="js/soal-data.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
